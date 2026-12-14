@@ -4,6 +4,8 @@ An A/B test analysis in Python: does a redesigned checkout page (fewer steps, ne
 
 > **Data note:** the dataset is synthetic. `generate_dataset.py` builds it with a fixed seed, and the Treatment lift is written into that code (11.2% vs 13.8% conversion). The project shows how to run and read an A/B test; the numbers are not from a real company.
 
+> **How this was built:** with AI assistance. AI tools (such as Claude, ChatGPT or Gemini) helped with the code, formulas, data and documentation. Author: Salil Gokhale.
+
 ## Problem
 A checkout redesign is only worth rolling out if the improvement is real and not random luck. The questions were:
 1. Does the new design raise the conversion rate?
